@@ -47,7 +47,7 @@
 </div>
 
 ## 📚 Atualmente Aprendendo
-- **Linguagens**: C, Python, SQL
+- **Linguagens**: C, Java, Python, SQL
 - **Frameworks**: Flask
 - **Ferramentas**: VS Code, GitHub, Pandas, Notion
 
