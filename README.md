@@ -47,9 +47,9 @@
 </div>
 
 ## 📚 Atualmente Aprendendo
-- **Linguagens**: C, Java, Python, SQL
+- **Linguagens**: Python, C, SQL, Java 
 - **Frameworks**: Flask
-- **Ferramentas**: VS Code, GitHub, Pandas, Notion
+- **Ferramentas**: VS Code, Notion, GitHub, Pandas 
 
 ## 🌟 Interesses
 - Backend
