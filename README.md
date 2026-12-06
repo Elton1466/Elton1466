@@ -27,7 +27,7 @@ I currently work as a **Platform Operations Intern at Ativa Investimentos**, sup
 
 My previous experience includes digital banking customer service, quality assurance, and technical support for electronic security systems. These roles helped me develop communication, organization, analytical thinking, and problem-solving skills.
 
-I am continuously developing my knowledge of **Python, Java, JavaScript, TypeScript, and SQL** through academic and personal projects. I hold the **ANBIMA CPA-10** certification and am interested in opportunities related to IT operations, systems analysis, and software development.
+I am continuously developing my knowledge of Python, Java, JavaScript, TypeScript, and SQL through academic and personal projects. I hold the ANBIMA CPA-10 certification and am interested in opportunities related to IT operations, systems analysis, and software development.
 
 ### Technical Skills
 
@@ -83,7 +83,7 @@ Atualmente, atuo como **Estagiário de Operações de Plataformas na Ativa Inves
 
 Minha trajetória também inclui experiências em atendimento bancário digital, monitoramento de qualidade e suporte técnico em sistemas de segurança eletrônica. Essas experiências contribuíram para o desenvolvimento da minha comunicação, organização, capacidade analítica e resolução de problemas.
 
-Venho desenvolvendo conhecimentos em **Python, Java, JavaScript, TypeScript e SQL** por meio de projetos acadêmicos e pessoais. Também possuo a certificação **CPA-10 da ANBIMA** e tenho interesse em oportunidades nas áreas de operações de TI, análise de sistemas e desenvolvimento de software.
+Venho desenvolvendo conhecimentos em Python, Java, JavaScript, TypeScript e SQL por meio de projetos acadêmicos e pessoais. Também possuo a certificação CPA-10 da ANBIMA e tenho interesse em oportunidades nas áreas de operações de TI, análise de sistemas e desenvolvimento de software.
 
 ### Conhecimentos Técnicos
 
